@@ -1,4 +1,0 @@
-===== EXTRA C - FALHA: categoria do aluno diferente da categoria do curso =====
- Matrícula realizada com sucesso! ✨ 
-nome	categoria_do_aluno	categoria_do_curso	curso
-Fada Incoerente	Fadas do Fogo	Fadas da Noite	Poções do Sono Profundo
